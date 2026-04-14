@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "notebooklm-mcp": {
+      "command": "C:\\Users\\super\\.local\\bin\\notebooklm-mcp.EXE",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONLEGACYWINDOWSSTDIO": "0"
+      }
+    }
+  }
+}
